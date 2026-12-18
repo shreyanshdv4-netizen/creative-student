@@ -1,0 +1,6 @@
+{
+  "name": "Creative Student",
+  "description": "An AI-powered personal teacher and interactive study companion that explains any topic step-by-step, generates adaptive quizzes, tracks progress, and works offline with saved lessons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
